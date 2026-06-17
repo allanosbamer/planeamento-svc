@@ -1,0 +1,10 @@
+# Añade este servicio a tu docker-compose.yml (donde ya corre n8n).
+# Quedan en la misma red, así n8n lo llama por el nombre 'planeamento-svc'.
+services:
+  planeamento-svc:
+    build: ./planeamento_service
+    container_name: planeamento-svc
+    restart: unless-stopped
+    # environment:
+    #   - API_TOKEN=pon-un-token-secreto   # opcional; si lo activas, envía cabecera X-Token en n8n
+    # No hace falta exponer puertos al exterior: n8n lo alcanza por red interna en http://planeamento-svc:8000
