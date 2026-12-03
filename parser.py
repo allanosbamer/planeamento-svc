@@ -13,8 +13,9 @@ ITEM  = re.compile(r'^\d{1,2}\.\d{2}$')
 OBRA  = re.compile(r'^(\d{6,7})\s*-\s*(.+)$')
 ECNUM = re.compile(r'^\d{8}$')
 # rangos x0 de columnas de fecha en filas de item
-DAF = (375, 424)   # Data Anx Fabr
-EXP = (424, 478)   # Expedição
+# centrados entre columnas: la posición varía ±5pt según el ancho de la tabla
+DAF = (350, 400)   # Data Anx Fabr
+EXP = (400, 470)   # Expedição
 
 def _parse(pdf_bytes):
     rows = []
